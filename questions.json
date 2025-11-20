@@ -1,0 +1,150 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "She ___ (read) a storybook right now.",
+    "options": ["was reading", "is reading", "will be reading"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q2",
+    "question": "They ___ (play) football when it started to rain.",
+    "options": ["are playing", "was playing", "were playing"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Tomorrow at this time, we ___ (travel) to Delhi.",
+    "options": ["will be travelling", "are travelling", "were travelling"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "I ___ (do) my homework at 7 p.m. yesterday.",
+    "options": ["am doing", "was doing", "will be doing"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Look! The dog ___ (chase) the cat.",
+    "options": ["is chasing", "was chasing", "will be chasing"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "We ___ going to the zoo this Sunday.",
+    "options": ["am", "was", "will be"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "I ___ helping my mother in the kitchen now.",
+    "options": ["am", "was", "will"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8",
+    "question": "He ___ drawing pictures when I called him.",
+    "options": ["is", "was", "will be"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Next week, they ___ travelling to the mountains.",
+    "options": ["are", "were", "will be"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "The children ___ watching TV right now.",
+    "options": ["are", "were", "will"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which sentence is in the present continuous tense?",
+    "options": [
+      "He was painting a picture yesterday.",
+      "She will be painting a picture tomorrow.",
+      "He is painting a picture now."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which sentence is in the past continuous tense?",
+    "options": [
+      "They were dancing at the party last night.",
+      "They are dancing at the party now.",
+      "They will be dancing tomorrow night."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which sentence is in future continuous tense?",
+    "options": [
+      "She is reading her book at the moment.",
+      "She was reading her book when I arrived.",
+      "She will be reading her book tomorrow at 5 p.m."
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which sentence shows past continuous tense?",
+    "options": [
+      "She will be eating dinner at 8 p.m.",
+      "She was eating dinner when I came in.",
+      "She is eating dinner right now."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Which sentence is present continuous?",
+    "options": [
+      "I was playing cricket yesterday.",
+      "I am playing cricket now.",
+      "I will be playing cricket tomorrow."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Identify the tense: We are playing in the park.",
+    "options": ["Present continuous", "Past continuous", "Future continuous"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "Identify the tense: I was studying when my friend called.",
+    "options": ["Present continuous", "Past continuous", "Future continuous"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Identify the tense: They will be working on the project tomorrow.",
+    "options": ["Present continuous", "Past continuous", "Future continuous"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Which sentence is not in continuous tense?",
+    "options": [
+      "The girl was dancing beautifully.",
+      "The girl dances beautifully.",
+      "The girl is dancing beautifully."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Which sentence is future continuous?",
+    "options": [
+      "He was travelling when I saw him.",
+      "He is travelling at this moment.",
+      "He will be travelling next week."
+    ],
+    "correct": 2
+  }
+]
